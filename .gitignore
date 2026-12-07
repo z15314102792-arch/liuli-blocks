@@ -1,0 +1,6 @@
+_lifecycle_record.json
+_check.js
+dist/*.apk
+android-apk/.gradle/
+android-apk/app/build/
+android-apk/build/
